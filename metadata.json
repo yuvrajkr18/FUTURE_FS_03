@@ -1,0 +1,7 @@
+{
+  "name": "Starbucks Reimagined: Eco-Futurism",
+  "description": "A premium rebranding project for Starbucks, focusing on a minimalist, eco-futuristic aesthetic with dynamic AI-powered content and high-end UI/UX.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
